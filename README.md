@@ -1,8 +1,7 @@
 # DECAF (MM 2026)
 Official implementation for "DECAF: Dual-path Evolving Cascaded Adversarial Filter for Cross-Modal Medical Image Registration" 
 
-[https://papers.miccai.org/miccai-2025/paper/1691_paper.pdf
-](https://dl.acm.org/doi/10.1145/3767308.3835257)
+https://dl.acm.org/doi/10.1145/3767308.3835257
 
 ## Citation:
 
